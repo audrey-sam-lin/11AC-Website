@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn | Black Lives Matter: Origins and Action</title>
+  <meta name="description" content="Learn how the Black Lives Matter movement began.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='16' r='9' fill='none' stroke='%231f5c46' stroke-width='3'/%3E%3Ccircle cx='20' cy='16' r='9' fill='none' stroke='%23c58a1b' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@500;600;700&family=Source+Serif+4:wght@400;600&display=swap">
+  <style>
+:root {
+  --bg: #fafaf7;
+  --surface: #ffffff;
+  --text: #1d2420;
+  --muted: #566159;
+  --line: #dcdfd8;
+  --accent: #1f5c46;
+  --accent-ink: #164533;
+  --accent-wash: #e6efe9;
+  --ochre: #c58a1b;
+  --note-bg: #fbf5e4;
+  --note-line: #d9b95a;
+  --note-text: #5b4a1a;
+  --r: 6px;
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 40px;
+  --s5: 64px;
+  --font-ui: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Source Serif 4", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+h1, h2, h3, .brand, .btn, .eyebrow, .nav a, .menu-toggle, .step, th, .next-label, .site-footer, .crumbs {
+  font-family: var(--font-ui);
+}
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; margin: 0 0 var(--s2); }
+h1 { font-size: clamp(2rem, 4.5vw, 2.75rem); font-weight: 700; }
+h2 { font-size: 1.5rem; font-weight: 700; }
+h3 { font-size: 1.125rem; font-weight: 600; margin-bottom: var(--s1); }
+p { margin: 0 0 var(--s2); }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--accent-ink); }
+:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 var(--s3); }
+.skip { position: absolute; left: -999px; top: 0; background: var(--text); color: #fff; padding: var(--s1) var(--s2); z-index: 10; }
+.skip:focus { left: 0; }
+
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding-top: var(--s1); padding-bottom: var(--s1); flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: var(--s1); font-weight: 700; font-size: 0.95rem; color: var(--text); text-decoration: none; }
+.brand svg { flex: none; }
+.nav { list-style: none; display: flex; gap: 2px; margin: 0; padding: 0; flex-wrap: wrap; }
+.nav a { display: block; padding: var(--s1) 10px; text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 500; border-bottom: 2px solid transparent; }
+.nav a:hover { border-bottom-color: var(--line); color: var(--text); }
+.nav a[aria-current="page"] { border-bottom-color: var(--accent); font-weight: 700; }
+.menu-toggle { display: none; background: var(--surface); border: 1px solid var(--line); padding: var(--s1) var(--s2); border-radius: var(--r); font-size: 0.9rem; cursor: pointer; color: var(--text); }
+
+main { padding-top: var(--s3); padding-bottom: var(--s5); }
+.hero { padding: var(--s4) 0 var(--s2); }
+.hero-small { padding: var(--s3) 0 var(--s1); }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; color: var(--accent); font-weight: 700; margin: 0 0 var(--s1); }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 40em; }
+.muted { color: var(--muted); font-size: 0.95rem; }
+.block { margin: var(--s4) 0; }
+.crumbs { font-size: 0.9rem; color: var(--muted); margin: var(--s1) 0 0; }
+
+.btn { display: inline-block; background: var(--accent); color: #fff; padding: 10px 18px; border-radius: var(--r); text-decoration: none; font-weight: 600; font-size: 1rem; margin: 0 var(--s1) var(--s1) 0; }
+.btn:hover { background: var(--accent-ink); color: #fff; }
+.btn-ghost { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 8px 16px; }
+.btn-ghost:hover { background: var(--accent-wash); color: var(--accent-ink); }
+button.btn { border: 0; cursor: pointer; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--s2); margin-top: var(--s2); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: var(--s3); text-decoration: none; color: var(--text); display: block; min-width: 0; }
+a.card:hover { border-color: var(--accent); color: var(--text); }
+.card p { margin: 0; color: var(--muted); font-size: 1rem; }
+.step { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: var(--s1); }
+
+.placeholder { background: var(--note-bg); border: 1px dashed var(--note-line); border-radius: var(--r); padding: var(--s2); color: var(--note-text); }
+.placeholder p { margin: 0; }
+.ph-who { display: block; font-family: var(--font-ui); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; margin-bottom: 4px; }
+
+.terms dt { font-family: var(--font-ui); font-weight: 700; margin-top: var(--s2); }
+.terms dd { margin: 4px 0 0; color: var(--muted); }
+.links { padding-left: 1.2em; margin: 0; }
+.links li { margin: var(--s1) 0; }
+.refs { list-style: none; padding: 0; margin: 0; }
+.refs li { padding-left: 2em; text-indent: -2em; margin: var(--s2) 0; }
+
+.search { width: 100%; max-width: 420px; padding: 10px var(--s2); font-size: 1rem; font-family: var(--font-ui); border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); margin: var(--s1) 0; color: var(--text); }
+.search:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px var(--accent-wash); }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); font-size: 0.95rem; }
+th, td { text-align: left; padding: 12px var(--s2); border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { background: var(--accent-wash); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+tbody th { background: transparent; text-transform: none; letter-spacing: 0; font-size: 0.95rem; width: 28%; }
+
+.connect-box { background: var(--accent-wash); border-radius: var(--r); padding: var(--s3); }
+
+.timeline { list-style: none; margin: 0; padding: 0 0 0 var(--s2); border-left: 2px solid var(--line); }
+.timeline li { display: flex; gap: var(--s2); padding: 0 0 var(--s3) var(--s3); position: relative; }
+.timeline li::before { content: ""; position: absolute; left: -22px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.timeline .year { font-family: var(--font-ui); font-weight: 700; color: var(--accent); min-width: 64px; }
+.timeline h3 { margin: 0 0 4px; }
+.timeline p { margin: 0; }
+.timeline .todo { opacity: 0.7; }
+.timeline .todo::before { background: var(--ochre); }
+
+.next-step { margin: var(--s5) 0 0; padding: var(--s3); background: var(--accent-wash); border-radius: var(--r); }
+.next-label { margin: 0 0 var(--s1); font-weight: 700; color: var(--accent); text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.08em; }
+
+.site-footer { border-top: 1px solid var(--line); padding: var(--s3) 0; color: var(--muted); font-size: 0.9rem; }
+.site-footer p { margin: 4px 0; }
+
+@media (max-width: 700px) {
+  body { font-size: 1.0625rem; }
+  .wrap { padding: 0 var(--s2); }
+  .menu-toggle { display: inline-block; }
+  nav { width: 100%; }
+  .nav { display: none; flex-direction: column; }
+  .nav.open { display: flex; }
+  .timeline li { flex-direction: column; gap: 2px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.level { display: none; align-items: center; gap: var(--s1); flex-wrap: wrap; margin: var(--s2) 0 var(--s1); }
+.js .level { display: flex; }
+.level-label { font-family: var(--font-ui); font-weight: 600; margin-right: var(--s1); }
+.level button { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; padding: 8px 14px; border: 1px solid var(--line); background: var(--surface); border-radius: var(--r); cursor: pointer; color: var(--text); }
+.level button:hover { border-color: var(--accent); }
+.level button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.level-note { margin: 0 0 var(--s2); }
+body[data-level="little"] .deeper { display: none; }
+body[data-level="a-lot"] .overview { display: none; }
+
+.overview, .deeper { margin: 0 0 var(--s3); }
+.tag { display: inline-block; font-family: var(--font-ui); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 var(--s1); }
+
+.take, .discuss { margin: 0 0 var(--s3); }
+.discuss { background: var(--accent-wash); border-radius: var(--r); padding: var(--s3); }
+.discuss h3 { margin-bottom: var(--s1); }
+.questions { margin: var(--s2) 0 0; padding-left: 1.2em; }
+.questions li { margin: var(--s1) 0; }
+
+.more { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); margin: var(--s1) 0; padding: 0 var(--s2); }
+.more summary { cursor: pointer; font-family: var(--font-ui); font-weight: 600; padding: 12px 0; }
+.more[open] { padding-bottom: var(--s2); }
+.more[open] summary { padding-bottom: var(--s1); }
+
+.photo-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--s2); margin: var(--s2) 0; }
+.photo-pair figure { margin: 0; min-width: 0; }
+.photo-ph { aspect-ratio: 4 / 3; max-width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; padding: var(--s2); background: var(--note-bg); border: 1px dashed var(--note-line); border-radius: var(--r); color: var(--note-text); }
+.photo-pair img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
+
+.source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+
+.tier { border-top: 2px solid var(--line); padding-top: var(--s4); }
+.tier > h2 { font-size: 1.85rem; }
+.tier h3 { font-size: 1.3rem; margin-top: var(--s4); }
+.tier ul { padding-left: 1.2em; }
+.tier li { margin: 4px 0; }
+.callout { background: var(--accent-wash); border-radius: var(--r); padding: var(--s3); margin: var(--s3) 0; }
+.callout p:last-child { margin-bottom: 0; }
+.callout .tag { display: block; }
+.reading { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: var(--s3); margin: var(--s3) 0; }
+.reading ul { list-style: none; padding: 0; margin: 0; }
+.reading li { margin: 0 0 var(--s2); }
+.reading li:last-child { margin-bottom: 0; }
+.reading a { font-family: var(--font-ui); font-weight: 600; font-size: 0.95rem; }
+.js body[data-level="little"] .tier:not(.tier-little),
+.js body[data-level="some"] .tier:not(.tier-some),
+.js body[data-level="a-lot"] .tier:not(.tier-a-lot) { display: none; }
+.js .tier { border-top: 0; padding-top: var(--s2); }
+
+</style>
+</head>
+<body data-level="some">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="home.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="9" fill="none" stroke="#1f5c46" stroke-width="3"/><circle cx="20" cy="16" r="9" fill="none" stroke="#c58a1b" stroke-width="3"/></svg><span>Black Lives Matter: Origins and Action</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav aria-label="Main">
+        <ul id="site-nav" class="nav"><li><a href="home.html">Home</a></li><li><a href="learn.html" aria-current="page">Learn</a></li><li><a href="connect.html">Connect</a></li><li><a href="act.html">Act</a></li><li><a href="sources.html">Primary sources</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="about.html">About</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <section class="hero hero-small">
+      <p class="eyebrow">Section 1</p>
+      <h1>Learn</h1>
+    <div class="level" role="group" aria-label="How much do you already know?">
+      <span class="level-label">How much do you already know?</span>
+      <button type="button" data-level="little" aria-pressed="false">I know very little</button>
+      <button type="button" data-level="some" aria-pressed="true">I know some</button>
+      <button type="button" data-level="a-lot" aria-pressed="false">I know a lot</button>
+    </div>
+    <p class="muted level-note">Pick the level that fits you. You can switch at any time.</p>
+
+    </section>
+
+    <section class="block tier tier-little" id="know-very-little">
+      <p class="eyebrow">I know very little</p>
+      <h2>Start with the basics</h2>
+      <p class="lead">Start here: Understanding the Black Lives Matter Movement</p>
+
+      <h3>What is the Black Lives Matter Movement?</h3>
+      <p>Black Lives Matter (BLM) is a social justice movement that addresses racism, racial inequality, and violence against Black people. The movement brought attention specifically to the many ways that Black communities experience discrimination, particularly through the criminal justice system and policing broadly. The phrase “Black Lives Matter” is an affirmation of the value, humanity, and experiences of Black people. It is not intended to suggest that other lives matter less. Rather, it emphasizes that Black lives have historically been discriminated against and treated as less within institutional structures that perpetuate racial inequality.</p>
+
+      <h3>Why and when did it begin?</h3>
+      <p>The Black Lives Matter movement began in 2013 following the killing of Trayvon Martin at the hands of a police officer, George Zimmerman. Martin was an unarmed Black teenager in Florida, and following the trial, Zimmerman was shockingly acquitted. After the verdict, activist Alicia Garza posted on Facebook expressing her frustration with the continual devaluation of Black lives. Her message inspired Patrisse Cullors and Opal Tometi to develop the hashtag #BlackLivesMatter, which turned the phrase into a movement.</p>
+      <p>In 2014, the movement gained momentum following the killing of Michael Brown, another unarmed Black teenager. This time it was by a police officer in Ferguson, Missouri. The protests that followed expanded the Black Lives Matter movement into a country-wide movement for justice.</p>
+
+      <h3>What does the movement stand for?</h3>
+      <p>Although the movement gained attention through protests against police violence, its goals extend beyond just police brutality. The movement draws attention to broader inequalities that affect the Black community, namely:</p>
+      <dl class="terms">
+        <dt>Racial discrimination</dt><dd>Unequal treatment of people based on their race</dd>
+        <dt>Systemic Racism</dt><dd>Inequality maintained through institutions, social practices, and policies</dd>
+        <dt>Equal opportunity</dt><dd>Belief that everyone deserves equal and fair access to education, healthcare, employment, and other opportunities</dd>
+      </dl>
+
+      <h3>Key people to know</h3>
+      <figure style="margin: var(--s2) 0;">
+        <div class="photo-ph" style="max-width: 640px;"><p>[Photo: Alicia Garza, Patrisse Cullors, and Opal Tometi]</p></div>
+        <figcaption>From left to right: Alicia Garza, Patrisse Cullors, and Opal Tometi</figcaption>
+      </figure>
+      <ul>
+        <li>Inspired #BlackLivesMatter and helped build the movement</li>
+      </ul>
+
+      <div class="callout">
+        <span class="tag">Think about it</span>
+        <p>Why might a movement like Black Lives Matter become necessary? What does the movement tell us about the relationship between historical racial inequality and present-day society?</p>
+      </div>
+
+      <div class="reading">
+        <span class="tag">Want to learn more</span>
+        <ul>
+          <li>Alicia Garza, “A Herstory of the #BlackLivesMatter Movement.”</li>
+          <li>Megan Ming Francis and Leah Wright-Rigueur, “Black Lives Matter in Historical Perspective.”</li>
+          <li><a href="https://blacklivesmatter.com/our-history/" target="_blank" rel="noopener">Black Lives Matter – Our History</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block tier tier-some" id="know-some">
+      <p class="eyebrow">I know some</p>
+      <h2>Explore the history and ideas behind BLM</h2>
+
+      <h3>History of Black Resistance</h3>
+      <p>Although the BLM movement gained national attention in 2013, the struggle for racial equality and an end to police violence has a much longer history in America. Black communities have for years organized, protested, and advocated for racial justice in response to discriminatory institutions and policies.</p>
+      <p>The Black Panther Party, founded in 1966 in Oakland, similarly challenged racial inequality through community organizing, political education, and demands for economic and social justice. Its Ten-Point Program explicitly outlined its demands in the form “What We Want, What We Believe”, which included an end to police brutality, equal access to employment and housing, quality education, and ultimately self-determination and autonomy for Black people.</p>
+      <p>Both the Black Lives Matter Movement and the Black Panther Party challenged systemic racism and police violence while demanding greater protection and equality for Black communities. Nevertheless, they emerged in completely different historical contexts and offered different organizational strategies.</p>
+      <p>Historian Russell Rickford emphasizes that Black Lives Matter should be understood as part of a broader history of Black freedom struggles rather than a completely new movement. Looking at this movement as a historical continuity enables us to recognize how contemporary activism builds upon the work of previous generations.</p>
+
+      <h3>Understanding Systemic Racism</h3>
+      <p>To understand what Black Lives Matter challenges, it is important to understand the difference between individual racism and systemic racism.</p>
+      <dl class="terms">
+        <dt>Individual racism</dt><dd>Prejudice or discriminatory behavior directed toward someone because of their race</dd>
+        <dt>Systemic Racism</dt><dd>Inequality that is deeply intertwined within social structures, policies, and institutions, creating unequal opportunities and outcomes for different racial groups</dd>
+      </dl>
+      <p style="margin-top: var(--s3);">In <em>The Theory of Racial Formation</em>, sociologists Michael Omi and Howard Winant argue that race is socially and politically structured rather than something that is biologically fixed. They explain that racial meanings are shaped through social and political institutions. This theory helps us understand why movements like the BLM movement are so important. BLM challenges the racial inequalities maintained through institutions (like law enforcement or the criminal justice system). Rather than viewing police violence as a collection of isolated incidents, the movement encourages people to examine the broader institutional structures that enable racial inequality.</p>
+
+      <h3>How the Black Lives Matter Movement Connects to other Forms of Oppression</h3>
+      <p>Racial inequality does not exist independently of other systems of oppression such as racism, sexism, and classism. The Combahee River Collective, a 1974 Black feminist organization, emphasizes the interconnected nature of other forms of oppression. Their statement explores the idea that individuals can experience many forms of oppression simultaneously. This perspective is especially relevant when examining Black Lives Matter because the experiences of Black individuals are not identical. Race can intersect with gender, class, sexuality, and other parts of social identity to shape unique individual experiences of inequality.</p>
+      <p>The Combahee River Collective’s ideas encourage us to consider whose experiences are overrepresented within the media of social movements. For example, the leadership of Black women was especially central to the Black Lives Matter Movement, particularly through Alicia Garza, Patrisse Cullors, and Opal Tometi.</p>
+
+      <h3>Connecting the Past to the Present day</h3>
+      <p>Black Lives Matter demonstrates how historical struggles for racial justice continue to influence contemporary movements. From the Black Panther Party’s demands for community protection to BLM’s organization against police brutality, Black liberation movements have consistently challenged institutions that perpetuate racial inequality.</p>
+      <p>Although the strategies and political environments of each of these movements are drastically different, their histories reveal the continuing demand for equal treatment, political representation, and institutional change. Understanding these connections allows us to look beyond just protests and instead consider the larger purpose of social movements: challenging existing structures and creating the possibility for a more equitable society.</p>
+
+      <div class="reading">
+        <span class="tag">Explore these primary resources</span>
+        <ul>
+          <li>Black Panther Party — Ten-Point Program (1966)<br><a href="https://www.blackpast.org/african-american-history/black-panther-party-ten-point-program-1966/" target="_blank" rel="noopener">Read the Ten-Point Program &rarr;</a></li>
+          <li>Combahee River Collective — Statement (1977)<br><a href="https://www.blackpast.org/african-american-history/combahee-river-collective-statement-1977/" target="_blank" rel="noopener">Read the statement &rarr;</a></li>
+        </ul>
+      </div>
+
+      <div class="photo-pair">
+        <figure><div class="photo-ph"><p>[Image: Black Panther Party logo]</p></div><figcaption>Black Panther Party Logo</figcaption></figure>
+        <figure><div class="photo-ph"><p>[Image: Black Lives Matter logo]</p></div><figcaption>Black Lives Matter Logo</figcaption></figure>
+      </div>
+
+      <div class="discuss">
+        <h3 style="margin-top: 0;">What do you notice? What do you wonder?</h3>
+        <ul class="questions">
+          <li>What similarities do you see between the messages or goals of these movements?</li>
+          <li>How does their method of organizing appear different or similar?</li>
+          <li>What do these logos reveal about the continuing struggle for racial justice?</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block tier tier-a-lot" id="know-a-lot">
+      <p class="eyebrow">I know a lot</p>
+      <h2>Think critically about the movement, its history, and its impact</h2>
+
+      <h3>Beyond the Individual: Examining Institutional Power</h3>
+      <p>To truly understand the Black Lives Matter Movement, we must look beyond individual incidents of police violence (Trayvon Martin or George Floyd) and instead examine the specific institutions and policies that shape individuals' experiences. While individual cases often bring national attention to racial injustice, they also raise broader questions about how law enforcement operates and how institutions' responses call for change.</p>
+      <p>Research by Frank Edwards, Hedwig Lee, and Michael Esposito in their 2019 article <em>Risk of being killed by police use of force in the United States by age, race–ethnicity, and sex</em> estimates that Black men face the highest lifetime risk of being killed by police. The researchers also found that this risk is particularly high between the ages of 20 and 35. This research is important because it places each individual incident within a broader pattern of racial inequality. Statistical evidence allows us to examine how these risks associated with law enforcement differ across racial groups.</p>
+      <p>“Black Lives Matter: A Commentary on Racism and Public Health” by Jennifer Jee-Lyn García and Mienah Zulfacar Sharif expands these discussions by examining racism and police violence as public health issues. They argue that systemic police harassment, mass incarceration, and residential segregation have consequences that extend beyond just the criminal justice system and affect the broader well-being of Black communities.</p>
+      <div class="callout">
+        <span class="tag">Consider</span>
+        <p>If racial inequality is maintained through institutions, what policies and structures must change?</p>
+      </div>
+
+      <h3>Digital Activism</h3>
+      <p>Social media has transformed how contemporary social movements communicate, organize, and gain public support. Unlike earlier activist movements that often relied on more centralized organizational structures, Black Lives Matter has used digital platforms to connect activists, share information, coordinate protests, and build networks across geographic boundaries.</p>
+      <p>In “Scaling Social Movements Through Social Media: The Case of Black Lives Matter,” Marcia Mundt examines how social media supports movement organizing. Their research highlights how digital platforms enable organizers to communicate, fundraise, distribute information, and connect different BLM organizations. In this way, digital media facilitated the entire engagement process.</p>
+      <p>However, digital activism also poses challenges. The authors discuss the surveillance of activists and direct online harassment, demonstrating how the same platform that creates opportunities for organizing can also expose activists to risks.</p>
+      <p>Nikita Carney’s research, “All Lives Matter, but So Does Race,” examines the online debate between #BlackLivesMatter and #AllLivesMatter. Carney explains how social media became a space where young activists challenged mainstream media narratives and responded to arguments that dismissed the significance of racial inequality.</p>
+      <p>Ultimately, this demonstrates that social media is not just a tool for spreading information. It is a platform where political narratives are contested, public opinion is shaped, and movements negotiate their visibility.</p>
+
+      <h3>The Policing of Activism</h3>
+      <p>The relationship between law enforcement and Black activism extends beyond the policing of protests. Historically, government institutions have also heavily monitored and attempted to restrict Black political organizing.</p>
+      <p>The archival collection “Federal Surveillance of African Americans, 1920–1984” provides FBI documents that demonstrate how the federal government directly monitored Black political organizations and activists through the 20th century. The collection includes records concerning figures such as A. Philip Randolph and Adam Clayton Powell Jr. These documents offer a unique historical perspective on the relationship between political activism and government surveillance. They also require critical examination because they are heavily reflective of the government’s perspective rather than necessarily representing the experiences or views of the activists being monitored.</p>
+      <p>This history can be compared with the challenges discussed in contemporary research on Black Lives Matter. Mundt identifies surveillance as an ongoing concern for modern activists, demonstrating how the relationship between government authority and Black political organizing remains an important issue.</p>
+      <div class="callout">
+        <span class="tag">Consider</span>
+        <p>How should we understand the relationship between governmental authority and the right to political expression? When does government surveillance threaten the ability of communities to organize and advocate for change?</p>
+      </div>
+
+      <h3>Can awareness really lead to institutional change?</h3>
+      <p>One of the most important questions surrounding Black Lives Matter is whether increased awareness and public participation can translate into lasting institutional change.</p>
+      <p>Social movements can bring great awareness and attention to injustices, challenge dominant political narratives, and encourage communities to demand accountability. However, raising awareness is not necessarily the same as changing the policies and institutions that contribute to inequality.</p>
+      <p>Michael Omi and Howard Winant’s Racial Formation Theory helps explain why institutional change really matters. As Omi and Winant argue, racial meanings are shaped through political and social institutions. In other words, institutions do not simply reflect existing racial inequalities; they also help produce and maintain them.</p>
+      <p>For this reason, understanding the Black Lives Matter movement also requires examining the institutions that have the authority to shape people’s everyday experiences. These may include:</p>
+      <ul>
+        <li>Law enforcement</li>
+        <li>City councils</li>
+        <li>School boards</li>
+        <li>Universities</li>
+      </ul>
+      <p>A useful case study is Minneapolis, Minnesota, where the 2020 protests following George Floyd’s murder brought national attention to the relationship between police departments, local government, and the communities' demands for accountability.</p>
+      <p>Looking at local governance helps us understand that political change does not happen only at the national level. Decisions made by local institutions can directly shape how policies are implemented and how communities experience them.</p>
+
+      <div class="discuss" style="margin-top: var(--s4);">
+        <h3 style="margin-top: 0;">Critical Thinking Questions: Beyond the Movement</h3>
+        <ol class="questions">
+          <li>Can a social movement achieve meaningful change without changing the institutions it challenges?</li>
+          <li>How can activists balance gaining public attention with protecting the privacy and safety of their communities?</li>
+          <li>What responsibilities do local governments have when communities demand institutional accountability?</li>
+          <li>How should social movements balance advocating for the specific communities they represent with building broader political coalitions?</li>
+        </ol>
+      </div>
+
+      <div class="reading">
+        <span class="tag">Explore the Research</span>
+        <p class="muted">These sources from our bibliography offer opportunities to explore more of the research behind the questions we pose:</p>
+        <ul>
+          <li>Edwards, Lee, and Esposito (2019) <em>Risk of Being Killed by Police Use of Force in the United States by Age, Race–Ethnicity, and Sex.</em><br><a href="https://www.pnas.org/doi/full/10.1073/pnas.1821204116" target="_blank" rel="noopener">Explore the research &rarr;</a></li>
+          <li>Mundt et al. (2018) <em>Scaling Social Movements Through Social Media: The Case of Black Lives Matter.</em><br><a href="https://journals.sagepub.com/doi/10.1177/2056305118807911" target="_blank" rel="noopener">Explore the research &rarr;</a></li>
+          <li>Carney (2016) <em>All Lives Matter, but So Does Race: Black Lives Matter and the Evolving Role of Social Media.</em><br><a href="https://journals.sagepub.com/doi/10.1177/0160597616643868" target="_blank" rel="noopener">Explore the research &rarr;</a></li>
+          <li>Gale Primary Sources <em>Federal Surveillance of African Americans, 1920–1984.</em><br><a href="https://go.gale.com/ps/aboutThisCollection?p=GDSC&amp;u=ucberkeley&amp;mCode=3ENB&amp;sid=GDSC" target="_blank" rel="noopener">Explore the archival collection &rarr;</a></li>
+          <li>García and Sharif (2015) <em>Black Lives Matter: A Commentary on Racism and Public Health.</em><br><a href="https://ajph.aphapublications.org/doi/full/10.2105/AJPH.2015.302706" target="_blank" rel="noopener">Explore the research &rarr;</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Follow the story in order</h2>
+      <p class="muted">Each page has the same parts: Context, Spark, Primary sources, and Go deeper.</p>
+      <div class="cards">
+        <a class="card" href="learn-origins.html"><span class="step">Step 1</span><h3>The origins</h3><p>[One-line summary]</p></a>
+        <a class="card" href="learn-earlier-movements.html"><span class="step">Step 2</span><h3>The Panthers and BLM, side by side</h3><p>[One-line summary]</p></a>
+        <a class="card" href="learn-institutions.html"><span class="step">Step 3</span><h3>Local governance and police violence</h3><p>[One-line summary]</p></a>
+        <a class="card" href="learn-concepts.html"><span class="step">Step 4</span><h3>Key ideas from our course</h3><p>[One-line summary]</p></a>
+      </div>
+    </section>
+
+    <aside class="next-step">
+      <p class="next-label">Next step</p>
+      <a class="btn" href="learn-origins.html">The origins &rarr;</a>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+    </div>
+  </footer>
+  <script>
+window.SITE_URL = 'https://claude.ai/artifact/9KZpSZF9UfSY5xFCcj7gEw';
+(function () {
+  document.documentElement.classList.add('js');
+
+  var btn = document.querySelector('.menu-toggle');
+  var nav = document.getElementById('site-nav');
+  if (btn && nav) {
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  var LEVELS = ['little', 'some', 'a-lot'];
+  function applyLevel(level) {
+    if (LEVELS.indexOf(level) === -1) level = 'some';
+    document.body.setAttribute('data-level', level);
+    var buttons = document.querySelectorAll('.level button');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-level') === level ? 'true' : 'false');
+    }
+  }
+  var saved = 'some';
+  try { saved = window.localStorage.getItem('blm-level') || 'some'; } catch (e) { saved = 'some'; }
+  applyLevel(saved);
+  var levelButtons = document.querySelectorAll('.level button');
+  for (var j = 0; j < levelButtons.length; j++) {
+    levelButtons[j].addEventListener('click', function () {
+      var level = this.getAttribute('data-level');
+      applyLevel(level);
+      try { window.localStorage.setItem('blm-level', level); } catch (e) {}
+    });
+  }
+
+  var input = document.getElementById('dir-search');
+  var table = document.getElementById('dir-table');
+  var count = document.getElementById('dir-count');
+  if (input && table) {
+    var rows = Array.prototype.slice.call(table.tBodies[0].rows);
+    input.addEventListener('input', function () {
+      var q = input.value.toLowerCase().trim();
+      var shown = 0;
+      rows.forEach(function (row) {
+        var match = row.textContent.toLowerCase().indexOf(q) !== -1;
+        row.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      count.textContent = q ? shown + ' of ' + rows.length + ' shown' : '';
+    });
+  }
+
+  var copy = document.getElementById('copy-link');
+  var msg = document.getElementById('copy-msg');
+  if (copy && msg) {
+    copy.addEventListener('click', function () {
+      var url = window.SITE_URL || window.location.href;
+      function done(ok) { msg.textContent = ok ? 'Link copied.' : 'Copy this link: ' + url; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(false); });
+      } else { done(false); }
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
