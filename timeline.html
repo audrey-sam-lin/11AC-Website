@@ -168,6 +168,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 </style>
 </head>
@@ -187,29 +203,32 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
     <section class="hero hero-small">
       <h1>Timeline</h1>
-      <p class="lead">A quick look at how the Panthers and Black Lives Matter connect across time. The Learn pages explain each moment.</p>
+      <p class="lead">A quick look at how the Black Panther Party, Black feminist organizing, and Black Lives Matter connect across time.</p>
     </section>
 
     <section class="block">
       <ol class="timeline">
-        <li><span class="year">1966</span><div><h3>The Black Panther Party's Ten-Point Program</h3><p>The Black Panther Party's Ten-Point Program laid out demands for racial justice, employment, housing, education, and an end to police brutality. <a href="learn-earlier-movements.html">See the comparison</a>.</p></div></li>
-        <li><span class="year">2013</span><div><h3>The Zimmerman verdict and a hashtag</h3><p>After George Zimmerman was acquitted in the killing of Trayvon Martin, Alicia Garza posted a message ending "Black lives matter," and Patrisse Cullors and Opal Tometi helped turn it into a hashtag. <a href="learn-origins.html">Read the origins</a>.</p></div></li>
-        <li><span class="year">2014</span><div><h3>Ferguson</h3><p>The Ferguson, Missouri uprisings against police brutality helped turn the hashtag into a movement in the streets. <a href="learn-origins.html">Read the origins</a>.</p></div></li>
-        <li class="todo"><span class="year">[Year]</span><div><h3>[Event]</h3><p>[One or two sentences, and a link to the Learn page that explains it.]</p></div></li>
-        <li class="todo"><span class="year">[Year]</span><div><h3>[Event]</h3><p>[One or two sentences, and a link to the Learn page that explains it.]</p></div></li>
+        <li><span class="year">1966</span><div><h3>The Black Panther Party and its Ten-Point Program</h3><p>Huey P. Newton and Bobby Seale founded the Black Panther Party in Oakland, California. Its Ten-Point Program laid out demands for racial justice, employment, housing, education, and an end to police brutality. <a href="sources.html">Read the Ten-Point Program</a>.</p></div></li>
+        <li><span class="year">1974</span><div><h3>The Combahee River Collective forms</h3><p>Black feminists in Boston formed the Combahee River Collective to fight racism, sexism, and class oppression together. <a href="learn.html">See how it connects to BLM</a>.</p></div></li>
+        <li><span class="year">1977</span><div><h3>The Combahee River Collective Statement</h3><p>The collective published its statement arguing that the major systems of oppression are interlocking. <a href="sources.html">Read about the statement</a>.</p></div></li>
+        <li><span class="year">2013</span><div><h3>The Zimmerman verdict and a hashtag</h3><p>After George Zimmerman was acquitted in the killing of Trayvon Martin, Alicia Garza posted a message ending &ldquo;Black lives matter,&rdquo; and Patrisse Cullors and Opal Tometi helped turn it into a hashtag. <a href="learn.html">Start with the basics</a>.</p></div></li>
+        <li><span class="year">2014</span><div><h3>Ferguson</h3><p>The killing of Michael Brown by a police officer in Ferguson, Missouri, led to protests that turned the hashtag into a nationwide movement. <a href="learn.html">Start with the basics</a>.</p></div></li>
+        <li><span class="year">2020</span><div><h3>George Floyd and Minneapolis</h3><p>A Minneapolis police officer murdered George Floyd. Black Lives Matter protests spread across the country, and a majority of the Minneapolis City Council pledged to replace the police department. <a href="act.html">See what happened next</a>.</p></div></li>
+        <li><span class="year">2021</span><div><h3>Minneapolis Ballot Question 2</h3><p>In November, Minneapolis voters rejected Ballot Question 2, which would have replaced the police department with a new Department of Public Safety. <a href="act.html">Read about local government</a>.</p></div></li>
+        <li><span class="year">2024</span><div><h3>Black Lives Matter Dayton and police accountability</h3><p>After Dayton, Ohio, officer Joseph Setty pled guilty to lesser charges in May, Black Lives Matter Dayton called for police contract reform and stronger investigations. <a href="connect.html">Read the case</a>.</p></div></li>
       </ol>
     </section>
 
     <aside class="next-step">
       <p class="next-label">Next step</p>
-      <a class="btn" href="learn.html">Learn the story in order &rarr;</a>
+      <a class="btn" href="learn.html">Start learning &rarr;</a>
     </aside>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>

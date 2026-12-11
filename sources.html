@@ -168,6 +168,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 </style>
 </head>
@@ -193,53 +209,81 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
     <section class="block source">
       <h2>The Black Panther Party Ten-Point Program</h2>
       <p class="muted">Black Panther Party, 1966. Also see the BlackPast.org entry by Annette Robertson-McGee.</p>
-      <p>[One or two sentences on why this source matters and where it appears on the site.]</p>
+      <p>The Ten-Point Program is the Black Panther Party&rsquo;s own statement of what it wanted and believed. On the Learn page, we use it to compare the Panthers&rsquo; demands with the goals of Black Lives Matter.</p>
+      <figure class="pic doc-img remote-img"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/What_we_want_BPP.jpg" alt="Printed page of the Black Panther Party platform, What We Want, What We Believe" loading="lazy"><figcaption>&ldquo;What We Want, What We Believe.&rdquo; Online Archive of California, UCLA Special Collections, via <a href="https://commons.wikimedia.org/wiki/File:What_we_want_BPP.jpg">Wikimedia Commons</a> (CC BY 2.5).</figcaption></figure>
       <div class="discuss">
         <h3>What to look for</h3>
         <ul class="questions"><li>Which of the ten points mention police or the justice system?</li><li>Which points are about daily needs like housing, jobs, and education? How do they connect to the police points?</li><li>Who is this document written to?</li></ul>
       </div>
-      <details class="more"><summary>Read the full text</summary><div class="placeholder"><p>[Paste the full text of the Ten-Point Program here, or link the source page.]</p></div></details>
+      <details class="more"><summary>The ten points in brief</summary>
+        <ol>
+          <li>Freedom, and the power to decide the future of the Black community.</li>
+          <li>Full employment for Black people.</li>
+          <li>An end to the economic exploitation of the Black community.</li>
+          <li>Decent housing.</li>
+          <li>Education that teaches the true history of Black people and of American society.</li>
+          <li>Exemption of Black men from military service.</li>
+          <li>An immediate end to police brutality and the killing of Black people.</li>
+          <li>Freedom for Black men held in prisons and jails.</li>
+          <li>Trials for Black people by juries of their peers from their own communities.</li>
+          <li>Land, bread, housing, education, clothing, justice, and peace.</li>
+        </ol>
+        <p><a href="https://www.blackpast.org/african-american-history/black-panther-party-ten-point-program-1966/">Read the full text on BlackPast.org &rarr;</a></p>
+      </details>
     </section>
 
     <section class="block source">
       <h2>The Combahee River Collective Statement</h2>
       <p class="muted">Combahee River Collective, 1977.</p>
-      <p>[One or two sentences on why this source matters and where it appears on the site.]</p>
+      <p>The Combahee River Collective Statement is a founding text of Black feminism. On the Learn page, it helps explain why the leadership of Black women, including Alicia Garza, Patrisse Cullors, and Opal Tometi, matters to Black Lives Matter.</p>
       <div class="discuss">
         <h3>What to look for</h3>
         <ul class="questions"><li>How does the statement describe the connections between race, class, gender, and sexuality?</li><li>What does it say about why the authors organize for themselves?</li><li>How does it compare with the Ten-Point Program?</li></ul>
       </div>
-      <details class="more"><summary>Read the full text</summary><div class="placeholder"><p>[Paste the full text or a key excerpt here, or link the source page.]</p></div></details>
+      <details class="more"><summary>Key ideas from the statement</summary>
+        <ul>
+          <li>The collective was a group of Black feminists in Boston who began meeting in 1974. Barbara Smith, Beverly Smith, and Demita Frazier wrote the statement in 1977.</li>
+          <li>It argues that &ldquo;the major systems of oppression are interlocking&rdquo;: racism, sexism, class oppression, and heterosexism work together.</li>
+          <li>It says Black women must organize for their own freedom, because no one else will put their needs first.</li>
+          <li>It criticizes sexism within Black liberation movements and racism within the white women&rsquo;s movement.</li>
+        </ul>
+        <p><a href="https://www.blackpast.org/african-american-history/combahee-river-collective-statement-1977/">Read the full statement on BlackPast.org &rarr;</a></p>
+      </details>
     </section>
 
     <section class="block source">
       <h2>Photographs</h2>
-      <p class="muted">Black Panther Party and Black Lives Matter photographs, with credits.</p>
+      <p class="muted">The Black Panther Party in the 1960s and Black Lives Matter today.</p>
       <div class="photo-pair">
         <figure>
-          <div class="photo-ph">[Photo 1]</div>
-          <figcaption>[Caption, date, photographer or archive]</figcaption>
+          <img src="img/panthers-line.jpg" alt="Members of the Black Panther Party standing in formation in black berets and leather jackets" loading="lazy">
+          <figcaption>Members of the Black Panther Party, late 1960s</figcaption>
         </figure>
         <figure>
-          <div class="photo-ph">[Photo 2]</div>
-          <figcaption>[Caption, date, photographer or archive]</figcaption>
+          <img src="img/blm-march.jpg" alt="Crowd at a Black Lives Matter march near the Washington Monument, with a Black Lives Matter flag raised above them" loading="lazy">
+          <figcaption>A Black Lives Matter march in Washington, D.C.</figcaption>
         </figure>
       </div>
       <div class="discuss">
         <h3>What do you notice? What do you wonder?</h3>
         <p class="muted">Compare the two photos before you read the captions.</p>
+        <ul class="questions"><li>What are people wearing and carrying in each photo? What message does that send?</li><li>How is each crowd organized?</li><li>What has changed between these two moments, and what has stayed the same?</li></ul>
       </div>
     </section>
 
     <section class="block source">
-      <h2>Federal Surveillance of African Americans, 1920–1984 (optional)</h2>
-      <p class="muted">FBI documents in the Gale Primary Sources archive. Berkeley library access is needed to open the archive, so add a screenshot or excerpt.</p>
-      <p>[One or two sentences on what this shows about how law enforcement has long watched Black activism.]</p>
+      <h2>Federal Surveillance of African Americans, 1920&ndash;1984</h2>
+      <p class="muted">FBI records collected in the Gale Primary Sources archive. Opening the archive requires a UC Berkeley library login.</p>
+      <p>This archive shows how the federal government watched Black Americans and their organizations throughout the twentieth century. It is evidence that law enforcement has long policed Black activism, which we compare with the surveillance Black Lives Matter activists face today.</p>
+      <figure class="pic doc-img remote-img"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Black_Panther_FBI_File_Part_01.pdf/page1-960px-Black_Panther_FBI_File_Part_01.pdf.jpg" alt="First page of an FBI file on the Black Panther Party" loading="lazy"><figcaption>First page of the FBI Charlotte Field Office file on the Black Panther Party, 1969&ndash;1976. Federal Bureau of Investigation, public domain, via <a href="https://commons.wikimedia.org/wiki/File:Black_Panther_FBI_File_Part_01.pdf">Wikimedia Commons</a>.</figcaption></figure>
       <div class="discuss">
         <h3>What to look for</h3>
         <ul class="questions"><li>Whose point of view do these records show?</li><li>What would the activists say about these records?</li></ul>
       </div>
-      <details class="more"><summary>Read the full text</summary><div class="placeholder"><p>[Add an excerpt or screenshot with a credit.]</p></div></details>
+      <details class="more"><summary>About this collection</summary>
+        <p>The FBI used Black informants to infiltrate organizations and sent agents to rallies and meetings, which limited First Amendment freedoms. The files cover figures such as A. Philip Randolph and Adam Clayton Powell Jr. Because these are FBI records, they reflect the government&rsquo;s perspective rather than the activists&rsquo; own voices.</p>
+        <p><a href="https://go.gale.com/ps/aboutThisCollection?p=GDSC&amp;u=ucberkeley&amp;mCode=3ENB&amp;sid=GDSC">Open the Gale collection &rarr;</a></p>
+      </details>
     </section>
 
     <aside class="next-step">
@@ -251,7 +295,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>
@@ -320,5 +364,13 @@ window.SITE_URL = 'https://claude.ai/artifact/9KZpSZF9UfSY5xFCcj7gEw';
 })();
 
 </script>
+  <script>
+  (function () {
+    var imgs = document.querySelectorAll('.remote-img img');
+    for (var i = 0; i < imgs.length; i++) {
+      imgs[i].addEventListener('error', function () { this.style.display = 'none'; });
+    }
+  })();
+  </script>
 </body>
 </html>

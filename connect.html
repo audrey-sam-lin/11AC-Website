@@ -168,6 +168,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 </style>
 </head>
@@ -192,6 +208,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
         <p style="font-size: 1.25rem; margin-bottom: var(--s1);">“We need the harm to stop in our communities. We need the damage to be repaired. We need to be able to have the opportunity to have a life of dignity, and the possibility to thrive.”</p>
         <p class="muted" style="margin: 0;">— Opal Tometi, co-founder of Black Lives Matter</p>
       </blockquote>
+      <figure class="pic"><img src="img/we-got-us-mural.jpg" alt="Mural reading We Got Us, with raised fists of different skin tones, above a memorial of flowers and candles" loading="lazy"><figcaption>&ldquo;We Got Us&rdquo; mural and community memorial</figcaption></figure>
       <p class="eyebrow">Overall question</p>
       <h2>“How does the history of Black activism connect to the institutions and communities that shape our lives today?”</h2>
       <p>The question suggests that we examine the long history of Black activism against inequalities and create a connection to the current world that we are living in. The fight for racial justice did not begin with the Black Lives Matter movement. Earlier movements, community organizations, and activists helped shape the conversations we continue to have today.</p>
@@ -204,20 +221,20 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
         <p style="margin: 0;">What do you notice between the two photographs? Is it still relevant to you or the society today?</p>
       </div>
       <div class="photo-pair">
-        <figure><div class="photo-ph"><p>[Photo: the Black Panther Party, 1960s]</p></div><figcaption>The Black Panther Party during the Civil Movement in the 1960s</figcaption></figure>
-        <figure><div class="photo-ph"><p>[Photo: a Black Lives Matter protest]</p></div><figcaption>Black Lives Matter, from 2013</figcaption></figure>
+        <figure><img src="img/panthers-1960s.jpg" alt="Black-and-white photograph of Black Panther Party members gathered outdoors in berets and leather jackets" loading="lazy"><figcaption>The Black Panther Party during the Civil Movement in the 1960s</figcaption></figure>
+        <figure><img src="img/blm-protest.jpg" alt="Protesters marching and holding a Black Lives Matter sign" loading="lazy"><figcaption>Black Lives Matter, from 2013</figcaption></figure>
       </div>
       <p>The picture on the left side is a photograph of the Black Panther Party during the Civil Movement in the 1960s. The movement highlights the concerned question: “How did everyday people challenge the gap between constitutional promises of equality and the reality of Jim Crow segregation, disenfranchisement, and racial violence?”</p>
       <p>The photograph on the right side is of Black Lives Matter from 2013, where people are protesting against systematic racial inequality and police brutality toward the community. The question continues to be revised and asks readers to answer: “Why do Black lives still face disproportionate violence, inequality, and lack of accountability across justice and civic systems?”</p>
-      <p>As you noticed the time difference between both movements, it both demonstrates the issues that Black Americans have continued to live with. To answer the question of what you notice, it is vitally important to recognize that both movements challenged racial injustice and police brutality; nevertheless, it emphasized the importance of Black communities having voice by organizing and holding public demonstrations. For instance, Black Panther Party emphasized community programs, self-determination, and political empowerment while Black Lives Matter uses decentralized organizing, digital activist protests, and community advocacy.</p>
+      <p>As you noticed the time difference between both movements, it both demonstrates the issues that Black Americans have continued to live with. To answer the question of what you notice, it is vitally important to recognize that both movements challenged racial injustice and police brutality; nevertheless, it emphasized the importance of Black communities having voice by organizing and holding public demonstrations. For instance, Black Panther Party emphasized community programs, self-determination, and political empowerment while Black Lives Matter uses <a class="term" href="glossary.html#decentralized-organizing">decentralized organizing</a>, digital activist protests, and community advocacy.</p>
     </section>
 
     <section class="block">
       <h2>Who has the power to shape our communities?</h2>
       <div class="cards">
-        <div class="card"><h3>School Board</h3><p>School boards influence educational opportunities through decisions about school funding, curriculum, discipline policies, and student resources. These decisions can affect whether students have equal access to education and receive the resources they need to pursue higher education.</p></div>
-        <div class="card"><h3>City Council</h3><p>City councils make decisions about local budgets, public services, housing, and community policies. These decisions can affect which neighborhoods receive resources and how communities are supported.</p></div>
-        <div class="card"><h3>Law Enforcement</h3><p>Law enforcement is responsible for implementing policy concerning public safety and policy. Their practices and accountability are strongly connected to Black Lives Matter.</p></div>
+        <div class="card"><img src="img/school-board.jpg" alt="A crowded public school board meeting" loading="lazy"><h3><a class="term" href="glossary.html#school-board">School Board</a></h3><p>School boards influence educational opportunities through decisions about school funding, curriculum, discipline policies, and student resources. These decisions can affect whether students have equal access to education and receive the resources they need to pursue higher education.</p></div>
+        <div class="card"><img src="img/city-council.jpg" alt="City council members seated at the dais during a public meeting" loading="lazy"><h3><a class="term" href="glossary.html#city-council">City Council</a></h3><p>City councils make decisions about local budgets, public services, housing, and community policies. These decisions can affect which neighborhoods receive resources and how communities are supported.</p></div>
+        <div class="card"><img src="img/police.jpg" alt="Police officers in uniform seen from behind" loading="lazy"><h3>Law Enforcement</h3><p>Law enforcement is responsible for implementing policy concerning public safety and policy. Their practices and accountability are strongly connected to Black Lives Matter.</p></div>
       </div>
       <blockquote style="margin: var(--s3) 0; padding: var(--s3); border-left: 4px solid var(--ochre); background: var(--surface); border-radius: var(--r);">
         <p>“The unnecessary and sometimes excessive use of force by police against protesters exhibits the very systemic racism and impunity they had taken to the streets to protest. The research shows that people who were simply exercising their human right to peacefully protest were met with such violence that they lost eyesight, survived brutal beatings, and suffered seizures and severe wounds,”</p>
@@ -225,6 +242,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
       </blockquote>
       <div class="discuss">
         <h3>Question to consider: Why does all of this matter to Black Lives Matter?</h3>
+        <figure class="pic narrow"><img src="img/stop-killing-us.jpg" alt="Painting of a crying Black woman under the words Stop Killing Us, surrounded by names including Trayvon Martin, Breonna Taylor, and George Floyd, ending with And So Many More" loading="lazy"><figcaption>&ldquo;Stop Killing Us&rdquo; artwork naming victims of police and racist violence</figcaption></figure>
         <p><strong>Fact:</strong> Black Americans were the most frequent targets of racially motivated hate crimes in the United States, accounting for roughly two-thirds of all racial hate crime victims.</p>
         <p style="margin: 0;">An important tip for answering the question is to reflect on your personal experience of witnessing Black Americans in our society. Are any laws that are created by the school board, city council, and the government based on equality or prejudice? Does everyone have enough resources to thrive in the environment or be left out?</p>
       </div>
@@ -248,27 +266,23 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
     </section>
 
     <section class="block">
-      <h2>Directory</h2>
+      <h2>Groups and resources</h2>
+      <p>These organizations are a place to start if you want to get involved, support people facing bail, or follow local decisions.</p>
       <label for="dir-search" class="muted">Search by name, topic, or place</label>
       <input id="dir-search" class="search" type="search" placeholder="Type to filter the list" autocomplete="off">
       <p id="dir-count" class="muted" aria-live="polite"></p>
       <div class="table-wrap">
         <table id="dir-table">
-          <thead><tr><th>Organization</th><th>Type</th><th>Focus</th><th>Where</th><th>Link</th></tr></thead>
+          <thead><tr><th>Organization</th><th>Type</th><th>Focus</th><th>Where</th></tr></thead>
           <tbody>
-            <tr><td>[Name]</td><td>[Campus / Community / National]</td><td>[What they work on]</td><td>[City or campus]</td><td>[Website link]</td></tr>
-            <tr><td>[Name]</td><td>[Type]</td><td>[Focus]</td><td>[Where]</td><td>[Website link]</td></tr>
-            <tr><td>[Name]</td><td>[Type]</td><td>[Focus]</td><td>[Where]</td><td>[Website link]</td></tr>
+            <tr><td><a href="https://blacklivesmatter.com/">Black Lives Matter</a></td><td>National</td><td>The movement&rsquo;s official site, with its history and current campaigns</td><td>United States</td></tr>
+            <tr><td><a href="https://bailproject.org/">The Bail Project</a></td><td>National</td><td>Pays bail for people who cannot afford it and works to end cash bail</td><td>United States</td></tr>
+            <tr><td><a href="https://www.communityjusticeexchange.org/">Community Justice Exchange</a></td><td>National network</td><td>Runs the National Bail Fund Network, a directory of local bail funds</td><td>United States</td></tr>
+            <tr><td><a href="https://berkeleyca.gov/your-government/city-council">Berkeley City Council</a></td><td>Local government</td><td>Meeting agendas, budget hearings, and how to give public comment</td><td>Berkeley, CA</td></tr>
+            <tr><td><a href="https://africam.berkeley.edu/">UC Berkeley African American Studies</a></td><td>Campus</td><td>Courses and events on Black history, politics, and culture</td><td>UC Berkeley</td></tr>
           </tbody>
         </table>
       </div>
-    </section>
-
-    <section class="block"><h2>How to find groups near you</h2>
-      <div class="placeholder"><p>[Steps for finding local groups: campus offices, city websites, social media.]</p></div>
-    </section>
-    <section class="block"><h2>How to reach out</h2>
-      <div class="placeholder"><p>[What to say in a first message, with a short example.]</p></div>
     </section>
 
     <aside class="next-step">
@@ -280,7 +294,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>

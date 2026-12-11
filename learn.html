@@ -168,6 +168,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 .tier { border-top: 2px solid var(--line); padding-top: var(--s4); }
 .tier > h2 { font-size: 1.85rem; }
@@ -227,25 +243,30 @@ body.gated .level-note { display: none; }
       <p class="eyebrow">I know very little</p>
       <h2>Start with the basics</h2>
       <p class="lead">Start here: Understanding the Black Lives Matter Movement</p>
+      <figure class="pic"><img src="img/blm-march.jpg" alt="Crowd at a Black Lives Matter march near the Washington Monument, with a Black Lives Matter flag raised above them" loading="lazy"><figcaption>A Black Lives Matter march in Washington, D.C.</figcaption></figure>
 
       <h3>What is the Black Lives Matter Movement?</h3>
       <p>Black Lives Matter (BLM) is a social justice movement that addresses racism, racial inequality, and violence against Black people. The movement brought attention specifically to the many ways that Black communities experience discrimination, particularly through the criminal justice system and policing broadly. The phrase “Black Lives Matter” is an affirmation of the value, humanity, and experiences of Black people. It is not intended to suggest that other lives matter less. Rather, it emphasizes that Black lives have historically been discriminated against and treated as less within institutional structures that perpetuate racial inequality.</p>
 
       <h3>Why and when did it begin?</h3>
-      <p>The Black Lives Matter movement began in 2013 following the killing of Trayvon Martin at the hands of a police officer, George Zimmerman. Martin was an unarmed Black teenager in Florida, and following the trial, Zimmerman was shockingly acquitted. After the verdict, activist Alicia Garza posted on Facebook expressing her frustration with the continual devaluation of Black lives. Her message inspired Patrisse Cullors and Opal Tometi to develop the hashtag #BlackLivesMatter, which turned the phrase into a movement.</p>
+      <p>The Black Lives Matter movement began in 2013 following the killing of Trayvon Martin at the hands of a police officer, George Zimmerman. Martin was an unarmed Black teenager in Florida, and following the trial, Zimmerman was shockingly <a class="term" href="glossary.html#acquittal">acquitted</a>. After the verdict, activist Alicia Garza posted on Facebook expressing her frustration with the continual devaluation of Black lives. Her message inspired Patrisse Cullors and Opal Tometi to develop the hashtag #BlackLivesMatter, which turned the phrase into a movement.</p>
       <p>In 2014, the movement gained momentum following the killing of Michael Brown, another unarmed Black teenager. This time it was by a police officer in Ferguson, Missouri. The protests that followed expanded the Black Lives Matter movement into a country-wide movement for justice.</p>
 
       <h3>What does the movement stand for?</h3>
       <p>Although the movement gained attention through protests against police violence, its goals extend beyond just police brutality. The movement draws attention to broader inequalities that affect the Black community, namely:</p>
       <dl class="terms">
-        <dt>Racial discrimination</dt><dd>Unequal treatment of people based on their race</dd>
-        <dt>Systemic Racism</dt><dd>Inequality maintained through institutions, social practices, and policies</dd>
-        <dt>Equal opportunity</dt><dd>Belief that everyone deserves equal and fair access to education, healthcare, employment, and other opportunities</dd>
+        <dt><a class="term" href="glossary.html#racial-discrimination">Racial discrimination</a></dt><dd>Unequal treatment of people based on their race</dd>
+        <dt><a class="term" href="glossary.html#systemic-racism">Systemic Racism</a></dt><dd>Inequality maintained through institutions, social practices, and policies</dd>
+        <dt><a class="term" href="glossary.html#equal-opportunity">Equal opportunity</a></dt><dd>Belief that everyone deserves equal and fair access to education, healthcare, employment, and other opportunities</dd>
       </dl>
 
       <h3>Key people to know</h3>
-      <figure style="margin: var(--s2) 0;">
-        <div class="photo-ph" style="max-width: 640px;"><p>[Photo: Alicia Garza, Patrisse Cullors, and Opal Tometi]</p></div>
+      <figure style="margin: var(--s2) 0; max-width: 720px;">
+        <div class="people">
+          <div><img src="img/garza.jpg" alt="Portrait of Alicia Garza" loading="lazy"><p>Alicia Garza</p></div>
+          <div><img src="img/cullors.jpg" alt="Portrait of Patrisse Cullors wearing a Black Lives Matter shirt" loading="lazy"><p>Patrisse Cullors</p></div>
+          <div><img src="img/tometi.jpg" alt="Portrait of Opal Tometi" loading="lazy"><p>Opal Tometi</p></div>
+        </div>
         <figcaption>From left to right: Alicia Garza, Patrisse Cullors, and Opal Tometi</figcaption>
       </figure>
       <ul>
@@ -272,21 +293,22 @@ body.gated .level-note { display: none; }
       <h2>Explore the history and ideas behind BLM</h2>
 
       <h3>History of Black Resistance</h3>
+      <figure class="pic"><img src="img/panthers-line.jpg" alt="Members of the Black Panther Party standing in formation in black berets and leather jackets" loading="lazy"><figcaption>Members of the Black Panther Party, late 1960s</figcaption></figure>
       <p>Although the BLM movement gained national attention in 2013, the struggle for racial equality and an end to police violence has a much longer history in America. Black communities have for years organized, protested, and advocated for racial justice in response to discriminatory institutions and policies.</p>
-      <p>The Black Panther Party, founded in 1966 in Oakland, similarly challenged racial inequality through community organizing, political education, and demands for economic and social justice. Its Ten-Point Program explicitly outlined its demands in the form “What We Want, What We Believe”, which included an end to police brutality, equal access to employment and housing, quality education, and ultimately self-determination and autonomy for Black people.</p>
+      <p>The Black Panther Party, founded in 1966 in Oakland, similarly challenged racial inequality through community organizing, political education, and demands for economic and social justice. Its Ten-Point Program explicitly outlined its demands in the form “What We Want, What We Believe”, which included an end to police brutality, equal access to employment and housing, quality education, and ultimately <a class="term" href="glossary.html#self-determination">self-determination</a> and autonomy for Black people.</p>
       <p>Both the Black Lives Matter Movement and the Black Panther Party challenged systemic racism and police violence while demanding greater protection and equality for Black communities. Nevertheless, they emerged in completely different historical contexts and offered different organizational strategies.</p>
       <p>Historian Russell Rickford emphasizes that Black Lives Matter should be understood as part of a broader history of Black freedom struggles rather than a completely new movement. Looking at this movement as a historical continuity enables us to recognize how contemporary activism builds upon the work of previous generations.</p>
 
       <h3>Understanding Systemic Racism</h3>
       <p>To understand what Black Lives Matter challenges, it is important to understand the difference between individual racism and systemic racism.</p>
       <dl class="terms">
-        <dt>Individual racism</dt><dd>Prejudice or discriminatory behavior directed toward someone because of their race</dd>
-        <dt>Systemic Racism</dt><dd>Inequality that is deeply intertwined within social structures, policies, and institutions, creating unequal opportunities and outcomes for different racial groups</dd>
+        <dt><a class="term" href="glossary.html#individual-racism">Individual racism</a></dt><dd>Prejudice or discriminatory behavior directed toward someone because of their race</dd>
+        <dt><a class="term" href="glossary.html#systemic-racism">Systemic Racism</a></dt><dd>Inequality that is deeply intertwined within social structures, policies, and institutions, creating unequal opportunities and outcomes for different racial groups</dd>
       </dl>
       <p style="margin-top: var(--s3);">In <em>The Theory of Racial Formation</em>, sociologists Michael Omi and Howard Winant argue that race is socially and politically structured rather than something that is biologically fixed. They explain that racial meanings are shaped through social and political institutions. This theory helps us understand why movements like the BLM movement are so important. BLM challenges the racial inequalities maintained through institutions (like law enforcement or the criminal justice system). Rather than viewing police violence as a collection of isolated incidents, the movement encourages people to examine the broader institutional structures that enable racial inequality.</p>
 
       <h3>How the Black Lives Matter Movement Connects to other Forms of Oppression</h3>
-      <p>Racial inequality does not exist independently of other systems of oppression such as racism, sexism, and classism. The Combahee River Collective, a 1974 Black feminist organization, emphasizes the interconnected nature of other forms of oppression. Their statement explores the idea that individuals can experience many forms of oppression simultaneously. This perspective is especially relevant when examining Black Lives Matter because the experiences of Black individuals are not identical. Race can intersect with gender, class, sexuality, and other parts of social identity to shape unique individual experiences of inequality.</p>
+      <p>Racial inequality does not exist independently of other systems of oppression such as racism, sexism, and classism. The <a class="term" href="glossary.html#combahee-river-collective">Combahee River Collective</a>, a 1974 Black feminist organization, emphasizes the interconnected nature of other forms of oppression. Their statement explores the idea that individuals can experience many forms of oppression simultaneously. This perspective is especially relevant when examining Black Lives Matter because the experiences of Black individuals are not identical. Race can intersect with gender, class, sexuality, and other parts of social identity to shape unique individual experiences of inequality.</p>
       <p>The Combahee River Collective’s ideas encourage us to consider whose experiences are overrepresented within the media of social movements. For example, the leadership of Black women was especially central to the Black Lives Matter Movement, particularly through Alicia Garza, Patrisse Cullors, and Opal Tometi.</p>
 
       <h3>Connecting the Past to the Present day</h3>
@@ -302,8 +324,8 @@ body.gated .level-note { display: none; }
       </div>
 
       <div class="photo-pair">
-        <figure><div class="photo-ph"><p>[Image: Black Panther Party logo]</p></div><figcaption>Black Panther Party Logo</figcaption></figure>
-        <figure><div class="photo-ph"><p>[Image: Black Lives Matter logo]</p></div><figcaption>Black Lives Matter Logo</figcaption></figure>
+        <figure><img src="img/bpp-poster.jpg" alt="Black Panther Party poster showing a black panther with the words An Attack Against One Is An Attack Against All" loading="lazy"><figcaption>Black Panther Party Logo</figcaption></figure>
+        <figure><img src="img/blm-logo.jpg" alt="Black Lives Matter logo: a raised fist inside a circle" loading="lazy"><figcaption>Black Lives Matter Logo</figcaption></figure>
       </div>
 
       <div class="discuss">
@@ -323,13 +345,14 @@ body.gated .level-note { display: none; }
       <h3>Beyond the Individual: Examining Institutional Power</h3>
       <p>To truly understand the Black Lives Matter Movement, we must look beyond individual incidents of police violence (Trayvon Martin or George Floyd) and instead examine the specific institutions and policies that shape individuals' experiences. While individual cases often bring national attention to racial injustice, they also raise broader questions about how law enforcement operates and how institutions' responses call for change.</p>
       <p>Research by Frank Edwards, Hedwig Lee, and Michael Esposito in their 2019 article <em>Risk of being killed by police use of force in the United States by age, race–ethnicity, and sex</em> estimates that Black men face the highest lifetime risk of being killed by police. The researchers also found that this risk is particularly high between the ages of 20 and 35. This research is important because it places each individual incident within a broader pattern of racial inequality. Statistical evidence allows us to examine how these risks associated with law enforcement differ across racial groups.</p>
-      <p>“Black Lives Matter: A Commentary on Racism and Public Health” by Jennifer Jee-Lyn García and Mienah Zulfacar Sharif expands these discussions by examining racism and police violence as public health issues. They argue that systemic police harassment, mass incarceration, and residential segregation have consequences that extend beyond just the criminal justice system and affect the broader well-being of Black communities.</p>
+      <p>“Black Lives Matter: A Commentary on Racism and Public Health” by Jennifer Jee-Lyn García and Mienah Zulfacar Sharif expands these discussions by examining racism and police violence as public health issues. They argue that systemic police harassment, <a class="term" href="glossary.html#mass-incarceration">mass incarceration</a>, and residential segregation have consequences that extend beyond just the criminal justice system and affect the broader well-being of Black communities.</p>
       <div class="callout">
         <span class="tag">Consider</span>
         <p>If racial inequality is maintained through institutions, what policies and structures must change?</p>
       </div>
 
       <h3>Digital Activism</h3>
+      <figure class="pic narrow"><img src="img/blm-instagram.jpg" alt="Collage of Black Lives Matter social media pages with the raised-fist logo" loading="lazy"><figcaption>Black Lives Matter on social media</figcaption></figure>
       <p>Social media has transformed how contemporary social movements communicate, organize, and gain public support. Unlike earlier activist movements that often relied on more centralized organizational structures, Black Lives Matter has used digital platforms to connect activists, share information, coordinate protests, and build networks across geographic boundaries.</p>
       <p>In “Scaling Social Movements Through Social Media: The Case of Black Lives Matter,” Marcia Mundt examines how social media supports movement organizing. Their research highlights how digital platforms enable organizers to communicate, fundraise, distribute information, and connect different BLM organizations. In this way, digital media facilitated the entire engagement process.</p>
       <p>However, digital activism also poses challenges. The authors discuss the surveillance of activists and direct online harassment, demonstrating how the same platform that creates opportunities for organizing can also expose activists to risks.</p>
@@ -338,7 +361,7 @@ body.gated .level-note { display: none; }
 
       <h3>The Policing of Activism</h3>
       <p>The relationship between law enforcement and Black activism extends beyond the policing of protests. Historically, government institutions have also heavily monitored and attempted to restrict Black political organizing.</p>
-      <p>The archival collection “Federal Surveillance of African Americans, 1920–1984” provides FBI documents that demonstrate how the federal government directly monitored Black political organizations and activists through the 20th century. The collection includes records concerning figures such as A. Philip Randolph and Adam Clayton Powell Jr. These documents offer a unique historical perspective on the relationship between political activism and government surveillance. They also require critical examination because they are heavily reflective of the government’s perspective rather than necessarily representing the experiences or views of the activists being monitored.</p>
+      <p>The archival collection “Federal Surveillance of African Americans, 1920–1984” provides FBI documents that demonstrate how the federal government directly monitored Black political organizations and activists through the 20th century. The collection includes records concerning figures such as A. Philip Randolph and Adam Clayton Powell Jr. These documents offer a unique historical perspective on the relationship between political activism and government <a class="term" href="glossary.html#surveillance">surveillance</a>. They also require critical examination because they are heavily reflective of the government’s perspective rather than necessarily representing the experiences or views of the activists being monitored.</p>
       <p>This history can be compared with the challenges discussed in contemporary research on Black Lives Matter. Mundt identifies surveillance as an ongoing concern for modern activists, demonstrating how the relationship between government authority and Black political organizing remains an important issue.</p>
       <div class="callout">
         <span class="tag">Consider</span>
@@ -348,7 +371,7 @@ body.gated .level-note { display: none; }
       <h3>Can awareness really lead to institutional change?</h3>
       <p>One of the most important questions surrounding Black Lives Matter is whether increased awareness and public participation can translate into lasting institutional change.</p>
       <p>Social movements can bring great awareness and attention to injustices, challenge dominant political narratives, and encourage communities to demand accountability. However, raising awareness is not necessarily the same as changing the policies and institutions that contribute to inequality.</p>
-      <p>Michael Omi and Howard Winant’s Racial Formation Theory helps explain why institutional change really matters. As Omi and Winant argue, racial meanings are shaped through political and social institutions. In other words, institutions do not simply reflect existing racial inequalities; they also help produce and maintain them.</p>
+      <p>Michael Omi and Howard Winant’s <a class="term" href="glossary.html#racial-formation">Racial Formation Theory</a> helps explain why institutional change really matters. As Omi and Winant argue, racial meanings are shaped through political and social institutions. In other words, institutions do not simply reflect existing racial inequalities; they also help produce and maintain them.</p>
       <p>For this reason, understanding the Black Lives Matter movement also requires examining the institutions that have the authority to shape people’s everyday experiences. These may include:</p>
       <ul>
         <li>Law enforcement</li>
@@ -382,27 +405,16 @@ body.gated .level-note { display: none; }
       </div>
     </section>
 
-    <section class="block">
-      <h2>Follow the story in order</h2>
-      <p class="muted">Each page has the same parts: Context, Spark, Primary sources, and Go deeper.</p>
-      <div class="cards">
-        <a class="card" href="learn-origins.html"><span class="step">Step 1</span><h3>The origins</h3><p>[One-line summary]</p></a>
-        <a class="card" href="learn-earlier-movements.html"><span class="step">Step 2</span><h3>The Panthers and BLM, side by side</h3><p>[One-line summary]</p></a>
-        <a class="card" href="learn-institutions.html"><span class="step">Step 3</span><h3>Local governance and police violence</h3><p>[One-line summary]</p></a>
-        <a class="card" href="learn-concepts.html"><span class="step">Step 4</span><h3>Key ideas from our course</h3><p>[One-line summary]</p></a>
-      </div>
-    </section>
-
     <aside class="next-step">
       <p class="next-label">Next step</p>
-      <a class="btn" href="learn-origins.html">The origins &rarr;</a>
+      <a class="btn" href="connect.html">Connect &rarr;</a>
     </aside>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>
@@ -475,9 +487,13 @@ window.SITE_URL = 'https://claude.ai/artifact/9KZpSZF9UfSY5xFCcj7gEw';
   (function () {
     var body = document.body;
     var btns = document.querySelectorAll('.level button');
+    var chosen = false;
+    try { chosen = window.sessionStorage.getItem('blm-level-chosen') === 'yes'; } catch (e) { chosen = false; }
+    if (chosen) { body.classList.remove('gated'); }
     for (var i = 0; i < btns.length; i++) {
-      btns[i].setAttribute('aria-pressed', 'false');
+      if (!chosen) btns[i].setAttribute('aria-pressed', 'false');
       btns[i].addEventListener('click', function () {
+        try { window.sessionStorage.setItem('blm-level-chosen', 'yes'); } catch (e) {}
         if (body.classList.contains('gated')) {
           body.classList.remove('gated');
           var first = document.querySelector('.tier-' + this.getAttribute('data-level'));

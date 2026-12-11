@@ -168,6 +168,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 </style>
 </head>
@@ -189,48 +205,35 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
       <p class="eyebrow">A self-guided resource</p>
       <h1>How Black Lives Matter began, and how people built it</h1>
       <p class="lead">This is a free, self-guided guide to how the Black Lives Matter movement began and how it connects to earlier Black activism, especially the Black Panther Party. Explore at your own pace and in any order. Each page ends with a next step.</p>
-      <p><a class="btn" href="learn.html">Start with Learn &rarr;</a> <a class="btn btn-ghost" href="sources.html">Read the primary sources</a></p>
+      <p><a class="btn btn-lg" href="learn.html">Start learning &rarr;</a></p>
     </section>
 
     <section class="block">
-      <h2>Start where you are</h2>
-      <p>Some visitors know this history well and some are meeting it for the first time. Pick a starting point and the Learn pages will show the version that fits.</p>
-    <div class="level" role="group" aria-label="How much do you already know?">
-      <span class="level-label">How much do you already know?</span>
-      <button type="button" data-level="little" aria-pressed="false">Very little</button>
-      <button type="button" data-level="some" aria-pressed="true">Some</button>
-      <button type="button" data-level="a-lot" aria-pressed="false">A lot</button>
-    </div>
-    <p class="muted level-note">Very little shows a plain overview. Some shows the overview and a deeper dive. A lot skips ahead to the deeper dive. You can change this at any time.</p>
-
-    </section>
-
-    <section class="block">
-      <h2>Three sections, one path</h2>
-      <p class="muted">Enter anywhere. The order below moves from understanding, to community, to action.</p>
+      <h2>Feel free to jump around</h2>
       <div class="cards">
-        <a class="card" href="learn.html"><span class="step">Step 1</span><h3>Learn</h3><p>[One sentence: the main section. How BLM began and how it connects to earlier movements.]</p></a>
-        <a class="card" href="connect.html"><span class="step">Step 2</span><h3>Connect</h3><p>[One sentence: who makes decisions near you, and how to find groups and people.]</p></a>
-        <a class="card" href="act.html"><span class="step">Step 3</span><h3>Act</h3><p>[One sentence: first steps at different levels.]</p></a>
+        <a class="card" href="learn.html"><h3>Learn</h3><p>Choose your level and learn how Black Lives Matter began, how it connects to the Black Panther Party, and the ideas behind it.</p></a>
+        <a class="card" href="connect.html"><h3>Connect</h3><p>See how the history of Black activism connects to the school boards, city councils, and police that shape our communities today.</p></a>
+        <a class="card" href="act.html"><h3>Act</h3><p>Turn awareness into action through local government, community involvement, and a sample email to your city council.</p></a>
       </div>
     </section>
 
-    <section class="block">
-      <h2>The questions we are asking</h2>
-      <p>We are not trying to prove one answer. We use Black Lives Matter and the Black Panther Party to think about how social movements work over time. Each Learn page shares part of our thinking and ends with questions for you to work through.</p>
-    </section>
-
-    <section class="block">
-      <h2>About this project</h2>
-      <p>We made this site for our ethnic studies course at UC Berkeley. It looks at how the Black Lives Matter movement emerged, how it is connected to earlier Black activist movements, and how institutions like law enforcement, city councils, and school boards fit into that history. <a href="about.html">More about the project</a>.</p>
-    </section>
+    <div class="two-col">
+      <section class="block">
+        <h2>The questions we are asking</h2>
+        <p>We are not trying to prove one answer. We use Black Lives Matter and the Black Panther Party to think about how social movements work over time. Each section shares part of our thinking and ends with questions for you to work through.</p>
+      </section>
+      <section class="block">
+        <h2>About this project</h2>
+        <p>We made this site for our ethnic studies course at UC Berkeley. It looks at how the Black Lives Matter movement emerged, how it is connected to earlier Black activist movements, and how institutions like law enforcement, city councils, and school boards fit into that history. <a href="about.html">More about the project</a>.</p>
+      </section>
+    </div>
 
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>

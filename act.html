@@ -168,6 +168,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 </style>
 </head>
@@ -194,8 +210,8 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
     <section class="block">
       <h2>How Local Government Shapes Policing</h2>
-      <p>Think about politics and what springs to mind. The President or perhaps Congress? Often local politics shape our day-to-day experiences much more than politics at the federal level. Things like city councils, school boards and local universities determine where the local budget will be spent. Decisions like how much local police budgets will be, what kinds of rules they are allowed to enforce and how to address citizen grievances regarding police also get decided at the local level. Often local politics make police oversight almost impossible. There are many cities whose budgets allocate a large portion for police at the expense of local mental health and affordable housing. Strong local police unions coupled with weak police oversight agencies almost guarantee no consequence for the officers, even when they commit serious harm.</p>
-      <p>An obvious example of this is the Minneapolis Police Department. In the aftermath of George Floyd's murder at the hands of a Minneapolis police officer, massive Black Lives Matter demonstrations swept the country. A majority of the Minneapolis City Council publicly committed to eliminating the city police department and creating a new public safety department based on community health and safety services. However, in order to make these promises a reality, the city council faced several hurdles. Minneapolis city charter regulations as well as lengthy legal and political challenges stood in the way of promised structural changes to Minneapolis city public safety. It was only after a November 2021 vote by the people of Minneapolis, where they rejected Ballot Question 2 to eliminate the police department, that these protests were recognized by some officials as ineffective without consistent civic participation.</p>
+      <p>Think about politics and what springs to mind. The President or perhaps Congress? Often local politics shape our day-to-day experiences much more than politics at the federal level. Things like city councils, school boards and local universities determine where the local budget will be spent. Decisions like how much local police budgets will be, what kinds of rules they are allowed to enforce and how to address citizen grievances regarding police also get decided at the local level. Often local politics make police oversight almost impossible. There are many cities whose budgets allocate a large portion for police at the expense of local mental health and affordable housing. Strong local <a class="term" href="glossary.html#police-union">police unions</a> coupled with weak police oversight agencies almost guarantee no consequence for the officers, even when they commit serious harm.</p>
+      <p>An obvious example of this is the Minneapolis Police Department. In the aftermath of George Floyd's murder at the hands of a Minneapolis police officer, massive Black Lives Matter demonstrations swept the country. A majority of the Minneapolis City Council publicly committed to eliminating the city police department and creating a new public safety department based on community health and safety services. However, in order to make these promises a reality, the city council faced several hurdles. Minneapolis city charter regulations as well as lengthy legal and political challenges stood in the way of promised structural changes to Minneapolis city public safety. It was only after a November 2021 vote by the people of Minneapolis, where they rejected <a class="term" href="glossary.html#ballot-measure">Ballot Question 2</a> to eliminate the police department, that these protests were recognized by some officials as ineffective without consistent civic participation.</p>
     </section>
 
     <section class="block">
@@ -204,7 +220,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
       <div class="cards">
         <div class="card"><span class="step">Level 1</span><h3>Stay informed</h3><p>For those with a lot of time on their hands, checking national news is less important than checking the news for the town in which they live. Looking up who is on the local town or city council, school board, and other local budget review bodies is essential. People learn a lot when they tell friends about it.</p></div>
         <div class="card"><span class="step">Level 2</span><h3>Get involved</h3><p>Getting more involved is even easier than checking the news. Meeting minutes can be requested from the town or city council, and most cities and towns allow people to testify on budget review proposals.</p></div>
-        <div class="card"><span class="step">Level 3</span><h3>Go deeper</h3><p>Those with time can go even deeper. Berkeley, California, has some very interesting methods of partitioning the budget, which are especially pertinent to student housing and policing. Getting more involved is as easy as getting involved in a mutual aid network or helping bail someone out, the link for which is available on the <a href="connect.html">Connect page</a> of the site.</p></div>
+        <div class="card"><span class="step">Level 3</span><h3>Go deeper</h3><p>Those with time can go even deeper. Berkeley, California, has some very interesting methods of partitioning the budget, which are especially pertinent to student housing and policing. Getting more involved is as easy as getting involved in a <a class="term" href="glossary.html#mutual-aid">mutual aid</a> network or helping bail someone out, the link for which is available on the <a href="connect.html">Connect page</a> of the site.</p></div>
       </div>
     </section>
 
@@ -271,7 +287,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>

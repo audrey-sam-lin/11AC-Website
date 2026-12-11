@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@500;600;700&family=Source+Serif+4:wght@400;600&display=swap">
   <style>
+.terms dt { scroll-margin-top: 80px; }
+.terms dt:target { color: var(--accent); }
 :root {
   --bg: #fafaf7;
   --surface: #ffffff;
@@ -168,6 +170,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 </style>
 </head>
@@ -187,38 +205,100 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
     <section class="hero hero-small">
       <h1>Glossary</h1>
-      <p class="lead">Key terms from the site in plain language, in alphabetical order.</p>
     </section>
 
     <section class="block">
       <dl class="terms">
-        <dt>Black Panther Party Ten-Point Program</dt>
-        <dd>A 1966 list of demands from the Black Panther Party, including an end to police brutality and calls for employment, housing, and education.</dd>
+        <dt id="accountability">Accountability</dt>
+        <dd>Being responsible for your actions and having to accept the consequences. In policing, it means officers and departments must answer to the public for how they use their power.</dd>
 
-        <dt>Institution</dt>
-        <dd>[Plain-language definition, with one example such as a police department or a school board.]</dd>
+        <dt id="acquittal">Acquittal</dt>
+        <dd>A court&rsquo;s decision that a person charged with a crime is not guilty. George Zimmerman&rsquo;s acquittal in 2013 sparked the first #BlackLivesMatter post.</dd>
 
-        <dt>Interlocking systems of oppression</dt>
+        <dt id="ballot-measure">Ballot measure</dt>
+        <dd>A question that voters decide directly in an election instead of leaving it to elected officials, such as Minneapolis&rsquo;s Ballot Question 2 in 2021.</dd>
+
+        <dt id="black-lives-matter">Black Lives Matter (BLM)</dt>
+        <dd>A social justice movement that addresses racism, racial inequality, and violence against Black people. It began in 2013 with a hashtag created by Alicia Garza, Patrisse Cullors, and Opal Tometi.</dd>
+
+        <dt id="black-panther-party">Black Panther Party</dt>
+        <dd>A political organization founded in 1966 in Oakland, California, by Huey P. Newton and Bobby Seale. It challenged police brutality and ran community programs, such as free breakfasts for children.</dd>
+
+        <dt id="ten-point-program">Black Panther Party Ten-Point Program</dt>
+        <dd>A 1966 list of demands from the Black Panther Party, written as &ldquo;What We Want, What We Believe.&rdquo; It called for an end to police brutality and for employment, housing, education, and self-determination.</dd>
+
+        <dt id="city-council">City council</dt>
+        <dd>The elected group that makes laws for a city and decides its budget, including how much money goes to the police, housing, and public services.</dd>
+
+        <dt id="civil-rights-movement">Civil Rights Movement</dt>
+        <dd>The struggle in the 1950s and 1960s by Black Americans and their allies to end legal segregation and win equal rights, including the right to vote.</dd>
+
+        <dt id="combahee-river-collective">Combahee River Collective</dt>
+        <dd>A Black feminist organization founded in Boston in 1974. Its 1977 statement argued that racism, sexism, and class oppression are connected and must be fought together.</dd>
+
+        <dt id="decentralized-organizing">Decentralized organizing</dt>
+        <dd>Organizing without one central leader or headquarters, so local groups make many of their own decisions. Black Lives Matter is often described this way.</dd>
+
+        <dt id="defund-the-police">Defund the police</dt>
+        <dd>A call to move some money from police budgets into services such as mental health care, housing, and education.</dd>
+
+        <dt id="digital-activism">Digital activism</dt>
+        <dd>Using social media and other online tools to share information, organize protests, raise money, and build support for a cause.</dd>
+
+        <dt id="equal-opportunity">Equal opportunity</dt>
+        <dd>The belief that everyone deserves equal and fair access to education, healthcare, employment, and other opportunities.</dd>
+
+        <dt id="individual-racism">Individual racism</dt>
+        <dd>Prejudice or discriminatory behavior directed toward someone because of their race.</dd>
+
+        <dt id="institution">Institution</dt>
+        <dd>An established organization or system that shapes how a society works, such as a police department, a court, a school board, or a university.</dd>
+
+        <dt id="interlocking-oppression">Interlocking systems of oppression</dt>
         <dd>The idea, from the Combahee River Collective, that race, class, gender, and sexuality cannot be separated. They work together at the same time.</dd>
 
-        <dt>Racial formation</dt>
+        <dt id="mass-incarceration">Mass incarceration</dt>
+        <dd>The very high rate of imprisonment in the United States, which falls hardest on Black and Latino communities.</dd>
+
+        <dt id="mutual-aid">Mutual aid</dt>
+        <dd>Community members sharing resources, such as food, money, or rides, to meet one another&rsquo;s needs directly.</dd>
+
+        <dt id="police-brutality">Police brutality</dt>
+        <dd>The use of excessive or unnecessary force by police, especially against people who are not a threat.</dd>
+
+        <dt id="police-union">Police union</dt>
+        <dd>An organization that represents police officers when they negotiate contracts with a city, including the rules for discipline and investigations.</dd>
+
+        <dt id="racial-discrimination">Racial discrimination</dt>
+        <dd>Unequal treatment of people based on their race.</dd>
+
+        <dt id="racial-formation">Racial formation</dt>
         <dd>The idea from Omi and Winant that race is not just biological. It is socially and politically constructed, and it changes through social institutions and political struggles.</dd>
 
-        <dt>[Term]</dt>
-        <dd>[Plain-language definition]</dd>
+        <dt id="school-board">School board</dt>
+        <dd>The elected group that runs a public school district. It decides school funding, curriculum, discipline policies, and student resources.</dd>
+
+        <dt id="self-determination">Self-determination</dt>
+        <dd>The right of a people to make decisions about their own lives and communities. It was a central demand of the Black Panther Party.</dd>
+
+        <dt id="surveillance">Surveillance</dt>
+        <dd>Close watching of a person or group, often by the government. For example, the FBI monitored Black activists and organizations through much of the twentieth century.</dd>
+
+        <dt id="systemic-racism">Systemic racism</dt>
+        <dd>Inequality that is deeply intertwined within social structures, policies, and institutions, creating unequal opportunities and outcomes for different racial groups.</dd>
       </dl>
     </section>
 
     <aside class="next-step">
       <p class="next-label">Next step</p>
-      <a class="btn" href="learn.html">Back to Learn &rarr;</a>
+      <a class="btn" id="go-back" href="learn.html">&larr; Go back to where you were</a>
     </aside>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>
@@ -287,5 +367,22 @@ window.SITE_URL = 'https://claude.ai/artifact/9KZpSZF9UfSY5xFCcj7gEw';
 })();
 
 </script>
+  <script>
+  (function () {
+    var back = document.getElementById('go-back');
+    if (!back) return;
+    var from = '';
+    try { from = document.referrer ? new URL(document.referrer) : ''; } catch (e) { from = ''; }
+    if (from && from.origin === window.location.origin && !/glossary\.html$/.test(from.pathname)) {
+      back.setAttribute('href', from.pathname.split('/').pop() || 'home.html');
+    }
+    back.addEventListener('click', function (e) {
+      if (window.history.length > 1 && from && from.origin === window.location.origin) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  })();
+  </script>
 </body>
 </html>

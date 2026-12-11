@@ -168,6 +168,22 @@ body[data-level="a-lot"] .overview { display: none; }
 figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
 .source { padding-bottom: var(--s2); border-bottom: 1px solid var(--line); }
+.btn-lg { font-size: 1.2rem; padding: 16px 32px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--s4); margin: var(--s4) 0; }
+.two-col > section { margin: 0; }
+.pic { margin: var(--s3) 0; }
+.pic img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.pic.narrow { max-width: 520px; }
+.people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); margin: var(--s2) 0 0; }
+.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); display: block; }
+.people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
+.card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
+.doc-img { max-width: 420px; border: 1px solid var(--line); }
+a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+a.term:hover { color: var(--accent); }
+.team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
+@media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
+
 
 </style>
 </head>
@@ -196,50 +212,63 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 
     <section class="block">
       <h2>Who this site is for</h2>
-      <div class="placeholder"><p>[2-3 sentences naming the audience: classmates and other students, some for whom these issues are lived experience and some meeting them for the first time. Say how the site respects both: nothing that explains away lived experience, and a deeper track for people who already know the history.]</p></div>
+      <p>This site is for our classmates and other students. Some visitors live with these issues every day or already know this history well, and some are meeting it for the first time. That is why the Learn section asks how much you already know: newcomers get a clear overview, and people who know a lot get deeper research and harder questions.</p>
     </section>
 
-    <section class="block">
+    <section class="block team">
       <h2>Our team</h2>
-      <ul class="links">
-        <li><strong>Audrey Lin:</strong> website</li>
-        <li><strong>Brooke Schwarz:</strong> Learn</li>
-        <li><strong>Bao Lu:</strong> Connect</li>
-        <li><strong>Justin Kim:</strong> Act</li>
-      </ul>
-    </section>
-
-    <section class="block">
-      <h2>Share this site</h2>
-      <p>It is a single link, so it is easy to pass along to friends, classmates, and community groups.</p>
-      <p><button class="btn" id="copy-link" type="button">Copy the link</button> <span id="copy-msg" class="muted" aria-live="polite"></span></p>
-    </section>
-
-    <section class="block">
-      <h2>Send a correction or a question</h2>
-      <div class="placeholder"><p>[Paste a shared group email or a form link for feedback. Do not use a personal address unless everyone agrees.]</p></div>
+      <p>Audrey Lin</p>
+      <p>Brooke Schwarz</p>
+      <p>Bao Lu</p>
+      <p>Justin Kim</p>
     </section>
 
     <section class="block">
       <h2>Privacy</h2>
-      <p>This site does not ask for or collect personal information. It has no accounts, forms, or ads. If you email us, we use your message only to reply.</p>
+      <p>This site does not ask for or collect personal information. It has no accounts, forms, or ads.</p>
     </section>
 
     <section class="block">
       <h2>Accessibility</h2>
-      <p>This site is built to work on phones and to be easy to read. If something does not work for you, please tell us using the contact above.</p>
+      <p>This site is built to work on phones and to be easy to read.</p>
+    </section>
+
+    <section class="block" id="references">
+      <h2>References</h2>
+      <ul class="refs">
+        <li>Black Panther Party. &ldquo;The Ten Point Program: What We Want, What We Believe.&rdquo; 1966.</li>
+        <li>&ldquo;Black Lives Matter Dayton Demanding Police Accountability and FOP Contract Reform.&rdquo; <em>Dayton 24/7 Now</em>, <a href="https://dayton247now.com/news/local/black-lives-matter-dayton-demanding-police-accountability-and-fop-contract-reform">dayton247now.com/news/local/black-lives-matter-dayton-demanding-police-accountability-and-fop-contract-reform</a>.</li>
+        <li>Black Lives Matter. &ldquo;Our History.&rdquo; <em>Black Lives Matter</em>, <a href="https://blacklivesmatter.com/our-history/">blacklivesmatter.com/our-history</a>.</li>
+        <li>Carney, Nikita. &ldquo;All Lives Matter, but So Does Race: Black Lives Matter and the Evolving Role of Social Media.&rdquo; <em>Humanity &amp; Society</em>, 2016, <a href="https://journals.sagepub.com/doi/10.1177/0160597616643868">doi.org/10.1177/0160597616643868</a>.</li>
+        <li>Combahee River Collective. &ldquo;The Combahee River Collective Statement.&rdquo; 1977. <em>BlackPast.org</em>, <a href="https://www.blackpast.org/african-american-history/combahee-river-collective-statement-1977/">blackpast.org/african-american-history/combahee-river-collective-statement-1977</a>.</li>
+        <li>Edwards, Frank, et al. &ldquo;Risk of Being Killed by Police Use of Force in the United States by Age, Race&ndash;Ethnicity, and Sex.&rdquo; <em>Proceedings of the National Academy of Sciences</em>, vol. 116, no. 34, 2019, pp. 16793&ndash;98, <a href="https://www.pnas.org/doi/full/10.1073/pnas.1821204116">doi.org/10.1073/pnas.1821204116</a>.</li>
+        <li>&ldquo;Federal Surveillance of African Americans, 1920&ndash;1984.&rdquo; <em>Gale Primary Sources</em>, Gale, <a href="https://go.gale.com/ps/aboutThisCollection?p=GDSC&amp;u=ucberkeley&amp;mCode=3ENB&amp;sid=GDSC">go.gale.com</a>.</li>
+        <li>Francis, Megan Ming, and Leah Wright-Rigueur. &ldquo;Black Lives Matter in Historical Perspective.&rdquo; <em>Annual Review of Law and Social Science</em>, 2021, <a href="https://doi.org/10.1146/annurev-lawsocsci-122120-100052">doi.org/10.1146/annurev-lawsocsci-122120-100052</a>.</li>
+        <li>Garc&iacute;a, Jennifer Jee-Lyn, and Mienah Zulfacar Sharif. &ldquo;Black Lives Matter: A Commentary on Racism and Public Health.&rdquo; <em>American Journal of Public Health</em>, 2015, <a href="https://ajph.aphapublications.org/doi/full/10.2105/AJPH.2015.302706">doi.org/10.2105/AJPH.2015.302706</a>.</li>
+        <li>Garza, Alicia. &ldquo;A Herstory of the #BlackLivesMatter Movement.&rdquo; <em>The Feminist Wire</em>, 7 Oct. 2014.</li>
+        <li>Mundt, Marcia, et al. &ldquo;Scaling Social Movements Through Social Media: The Case of Black Lives Matter.&rdquo; <em>Social Media + Society</em>, 2018, <a href="https://journals.sagepub.com/doi/10.1177/2056305118807911">doi.org/10.1177/2056305118807911</a>.</li>
+        <li>Navratil, Liz. &ldquo;Minneapolis Voters Reject Plan to Overhaul City Policing.&rdquo; <em>Star Tribune</em>, 3 Nov. 2021.</li>
+        <li>Omi, Michael, and Howard Winant. <em>Racial Formation in the United States</em>. 3rd ed., Routledge, 2014.</li>
+        <li>Ray, Rashawn. &ldquo;What Does &lsquo;Defund the Police&rsquo; Mean and Does It Have Merit?&rdquo; Brookings Institution, 19 June 2020.</li>
+        <li>Rickford, Russell. &ldquo;Black Lives Matter: Toward a Modern Practice of Mass Struggle.&rdquo; <em>New Labor Forum</em>, vol. 25, no. 1, 2016, pp. 34&ndash;42, <a href="https://journals.sagepub.com/doi/10.1177/1095796015620171">doi.org/10.1177/1095796015620171</a>.</li>
+        <li>Robertson-McGee, Annette. &ldquo;Black Panther Party Ten-Point Program (1966).&rdquo; <em>BlackPast.org</em>, <a href="https://www.blackpast.org/african-american-history/black-panther-party-ten-point-program-1966/">blackpast.org/african-american-history/black-panther-party-ten-point-program-1966</a>.</li>
+        <li>Taylor, Keeanga-Yamahtta. <em>From #BlackLivesMatter to Black Liberation</em>. Haymarket Books, 2016.</li>
+        <li>Taylor, Ula. &ldquo;Origins of African American Studies at UC-Berkeley.&rdquo; <em>The Western Journal of Black Studies</em>, vol. 34, no. 2, Summer 2010.</li>
+        <li>Tillery, Alvin B., Jr. &ldquo;What Kind of Movement Is Black Lives Matter? The View from Twitter.&rdquo; <em>Journal of Race, Ethnicity, and Politics</em>, 2019.</li>
+        <li>Williamson, Vanessa, et al. &ldquo;Black Lives Matter: Evidence That Police-Caused Deaths Predict Protest Activity.&rdquo; <em>Perspectives on Politics</em>, vol. 16, no. 2, 2018, pp. 400&ndash;15.</li>
+      </ul>
     </section>
 
     <aside class="next-step">
       <p class="next-label">Next step</p>
-      <a class="btn" href="references.html">See references and keep reading &rarr;</a>
+      <a class="btn" href="home.html">Back to the start &rarr;</a>
     </aside>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p>Made by Audrey Lin, Brooke Schwarz, Bao Lu, and Justin Kim for Ethnic Studies at UC Berkeley.</p>
-      <p><a href="glossary.html">Glossary</a> &middot; <a href="references.html">References</a> &middot; <a href="#main">Back to top</a></p>
+      <p><a href="glossary.html">Glossary</a> &middot; <a href="about.html#references">References</a> &middot; <a href="#main">Back to top</a></p>
     </div>
   </footer>
   <script>
