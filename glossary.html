@@ -11,7 +11,9 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@500;600;700&family=Source+Serif+4:wght@400;600&display=swap">
   <style>
 .terms dt { scroll-margin-top: 80px; }
-.terms dt:target { color: var(--accent); }
+.terms dt:target, .terms dt:target + dd { background: #fbefc7; margin-left: -12px; margin-right: -12px; padding-left: 12px; padding-right: 12px; }
+.terms dt:target { color: var(--accent-ink); border-radius: var(--r) var(--r) 0 0; padding-top: 8px; }
+.terms dt:target + dd { border-radius: 0 0 var(--r) var(--r); padding-bottom: 10px; color: var(--text); }
 :root {
   --bg: #fafaf7;
   --surface: #ffffff;
@@ -181,8 +183,8 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 .people p { font-family: var(--font-ui); font-weight: 600; font-size: 0.9rem; margin: 6px 0 0; text-align: center; }
 .card img { display: block; width: calc(100% + 2 * var(--s3)); margin: calc(-1 * var(--s3)) calc(-1 * var(--s3)) var(--s2); aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r) var(--r) 0 0; max-width: none; }
 .doc-img { max-width: 420px; border: 1px solid var(--line); }
-a.term { color: inherit; text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
-a.term:hover { color: var(--accent); }
+a.term { color: var(--accent); font-weight: 600; text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+a.term:hover { color: var(--accent-ink); text-decoration-style: solid; }
 .team p { margin: 0 0 4px; font-family: var(--font-ui); font-weight: 600; }
 @media (max-width: 520px) { .people { grid-template-columns: 1fr; max-width: 320px; } }
 
