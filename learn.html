@@ -186,10 +186,16 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
 .js body[data-level="some"] .tier:not(.tier-some),
 .js body[data-level="a-lot"] .tier:not(.tier-a-lot) { display: none; }
 .js .tier { border-top: 0; padding-top: var(--s2); }
+body.gated main > .block, body.gated .next-step { display: none; }
+.gate-prompt { display: none; }
+body.gated .gate-prompt { display: block; font-family: var(--font-ui); font-weight: 600; color: var(--accent); }
+body.gated .level { display: flex; background: var(--accent-wash); padding: var(--s3); border-radius: var(--r); }
+body.gated .level-note { display: none; }
 
 </style>
 </head>
-<body data-level="some">
+<body data-level="some" class="gated">
+  <noscript><style>body.gated main > .block, body.gated .next-step { display: block !important; } .gate-prompt { display: none !important; }</style></noscript>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -206,6 +212,7 @@ figcaption { font-size: 0.9rem; color: var(--muted); margin-top: var(--s1); }
     <section class="hero hero-small">
       <p class="eyebrow">Section 1</p>
       <h1>Learn</h1>
+    <p class="gate-prompt">Before you start, choose how much you already know. We'll show you the guide that fits.</p>
     <div class="level" role="group" aria-label="How much do you already know?">
       <span class="level-label">How much do you already know?</span>
       <button type="button" data-level="little" aria-pressed="false">I know very little</button>
@@ -464,5 +471,21 @@ window.SITE_URL = 'https://claude.ai/artifact/9KZpSZF9UfSY5xFCcj7gEw';
 })();
 
 </script>
+  <script>
+  (function () {
+    var body = document.body;
+    var btns = document.querySelectorAll('.level button');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('aria-pressed', 'false');
+      btns[i].addEventListener('click', function () {
+        if (body.classList.contains('gated')) {
+          body.classList.remove('gated');
+          var first = document.querySelector('.tier-' + this.getAttribute('data-level'));
+          if (first) first.scrollIntoView({ block: 'start' });
+        }
+      });
+    }
+  })();
+  </script>
 </body>
 </html>
